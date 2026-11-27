@@ -1,64 +1,38 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Olá, eu sou o Renan Danilo 👋
 
-###
+**Senior Data Scientist | Causal Inference | Econometrics | Machine Learning**
 
-<p align="left">I’m Renan!</p>
+Cientista de Dados com mais de 5 anos de experiência transformando dados em decisões de negócio nos setores de **AdTech & Media Analytics**, **Logística** e **Meios de Pagamento**. Atualmente atuo como **Senior Data Scientist na JCDecaux**, liderando tecnicamente análises de mensuração de impacto, inferência causal e pricing para campanhas OOH, DOOH e Retail Media.
 
-<p align="left">I’m a Computer Science student and currently working as a Senior Data Analyst. My journey has been evolving into a strong blend of Data Science, Statistics, and Artificial Intelligence, with a growing focus on transitioning into Data Engineering.</p>
+---
 
-###
+### 🎯 Especialidades & Impacto
 
-<h2 align="left">About me</h2>
+- **Inferência Causal & Econometria:** mensuração de incrementalidade e *Sales Lift* com **Difference-in-Differences (DiD)**, **Synthetic Control** e **Nearest Neighbor Matching** (estudos realizados para marcas como Google, Bauducco, Qualy e Seara).
+- **Experimentação & Mídia:** desenho e análise de **Testes A/B** e alocação de mídia que sustentaram **+15% de lift incremental**.
+- **Modelagem Preditiva & Pricing:** previsão de audiência, demanda e cadastros em produção, além de estudos de elasticidade de preços.
+- **Automação & IA:** criação de pipelines ETL e automação de rotinas analíticas com **Agentes de IA**, Python, Django/REST e Celery.
 
-###
+---
 
-<p align="left">
-✨ Creating bugs since: 2023, when I started exploring the world of programming.<br><br>
-📊 Passionate about: Statistics, Data Science, and building intelligent systems.<br><br>
-🤖 I work with: Predictive modeling, machine learning pipelines, and data-driven decision making.<br><br>
-📚 I'm currently learning: Advanced database architectures, distributed systems, and cloud-based data engineering tools.<br><br>
-🎯 Goals: To become a Data Engineer specialized in scalable, AI-powered solutions.<br><br>
-🎲 Fun fact: I love solving complex puzzles—whether they're mathematical
-</p>
+### 🛠️ Stack Técnica
 
-###
+**Linguagens & Dados:** `Python` · `SQL` · `R` · `Pandas`  
+**Bancos & Cloud:** `Snowflake` · `AWS` · `PostgreSQL` · `SQL Server` · `MySQL`  
+**BI & Engenharia:** `Power BI` · `Git` · `Django REST` · `Celery`  
+**Métodos:** `Inferência Causal` · `Econometria` · `Machine Learning` · `Testes A/B` · `Pricing Analytics`
 
-<h2 align="left">Techs & Tools</h2>
+---
 
-###
+### 🎓 Formação Acadêmica
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="oracle logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-</div>
+- **Bacharelado em Ciência da Computação** — PUC-SP *(conclusão prevista: dez/2026)*
+- **Formação em Inteligência Artificial** — FIAP *(conclusão prevista: dez/2026)*
 
-###
+---
 
-<h2 align="left">GitHub Stats</h2>
+### 📫 Contato
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=renandpereira&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=renandpereira&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph" />
-</div>
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/renandanilotecnologia)
+[[https://img.shields.io/badge/Email-renansantos4978%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white]](mailto:renansantos4978@gmail.com)
 
