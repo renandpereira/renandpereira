@@ -26,8 +26,8 @@ Cientista de Dados com mais de 5 anos de experiência transformando dados em dec
 
 ### 🎓 Formação Acadêmica
 
-- **Bacharelado em Ciência da Computação** — PUC-SP *(conclusão prevista: dez/2026)*
-- **Formação em Inteligência Artificial** — FIAP *(conclusão prevista: dez/2026)*
+- **Bacharelado em Ciência da Computação** - PUC-SP *(conclusão: dez/2026)*
+- **Formação em Inteligência Artificial** - FIAP *(conclusão: dez/2026)*
 
 ---
 
